@@ -1,5 +1,5 @@
-// 小町書庫 PWA cache v0.9.2 — cache name changes with each release.
-const CACHE = 'komachi-shoko-v092-20261226';
+// 小町書庫 PWA cache v0.9.3 — cache name changes with each release.
+const CACHE = 'komachi-shoko-v093-20261226';
 const ASSETS = ['./index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
